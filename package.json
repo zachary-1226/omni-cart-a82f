@@ -1,0 +1,9 @@
+{
+  "name": "omni-cart-a82f",
+  "version": "1.0.0",
+  "description": "A modern e-commerce platform built with Django",
+  "author": "Zachary",
+  "scripts": {
+    "start": "python Ecommerce_Proj/eco_server.py runserver"
+  }
+}
